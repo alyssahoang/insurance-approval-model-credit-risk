@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 194" width="960" height="194" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img"><title>One agent sells 13% of policies and brings 59% of claims</title>
+<rect width="960" height="194" fill="#ffffff"/>
+<text x="24.0" y="38.0" font-size="22" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">One agent sells 13% of policies and brings 59% of claims</text>
+<text x="24.0" y="62.0" font-size="15" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">Agent agt_0005, among 16 agents</text>
+<text x="176.0" y="119.0" font-size="15" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">Share of policies</text>
+<path d="M190,103 H283.0 Q287.0,103 287.0,107 V121 Q287.0,125 283.0,125 H190 Z" fill="#b8bec6"/>
+<text x="297.0" y="119.0" font-size="15" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">13%</text>
+<text x="176.0" y="163.0" font-size="15" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">Share of claims</text>
+<path d="M190,147 H626.0 Q630.0,147 630.0,151 V165 Q630.0,169 626.0,169 H190 Z" fill="#f47230"/>
+<text x="640.0" y="163.0" font-size="15" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">59%</text>
+<line x1="190" y1="92" x2="190" y2="180" stroke="#b8bec6"/></svg>

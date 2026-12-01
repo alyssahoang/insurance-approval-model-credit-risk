@@ -1,0 +1,7 @@
+model,auc,claims_found_top20,claim_rate_top20,average_prediction
+At random,0.5,0.2,0.0146,
+Product claim rate (no model),0.7976,0.6675,0.0488,0.0146
+Logistic regression,0.8172,0.6982,0.0511,0.0147
+Elastic Net + SMOTE,0.8175,0.6962,0.0509,0.335
+Gradient boosting,0.8243,0.6998,0.0512,0.0147
+"Elastic Net + SMOTE, bins fitted on all rows",0.8294,0.7122,0.0521,0.336

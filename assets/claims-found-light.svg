@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 282" width="960" height="282" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img"><title>Sorting policies by product finds almost as many claims as a model</title>
+<rect width="960" height="282" fill="#ffffff"/>
+<text x="24.0" y="38.0" font-size="22" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">Sorting policies by product finds almost as many claims as a model</text>
+<text x="24.0" y="62.0" font-size="15" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">Share of all claims among the 20% of policies reviewed, on policies not used for training</text>
+<text x="216.0" y="119.0" font-size="15" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">Random policies</text>
+<path d="M230,103 H346.0 Q350.0,103 350.0,107 V121 Q350.0,125 346.0,125 H230 Z" fill="#b8bec6"/>
+<text x="360.0" y="119.0" font-size="15" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">20% of claims</text>
+<text x="216.0" y="163.0" font-size="15" text-anchor="end" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">Claim rate of the product</text>
+<path d="M230,147 H626.5 Q630.5,147 630.5,151 V165 Q630.5,169 626.5,169 H230 Z" fill="#257de0"/>
+<text x="640.5" y="163.0" font-size="15" text-anchor="start" font-weight="600" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#191919">67% of claims</text>
+<text x="216.0" y="207.0" font-size="15" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">Logistic regression</text>
+<path d="M230,191 H644.9 Q648.9,191 648.9,195 V209 Q648.9,213 644.9,213 H230 Z" fill="#b8bec6"/>
+<text x="658.9" y="207.0" font-size="15" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">70% of claims</text>
+<text x="216.0" y="251.0" font-size="15" text-anchor="end" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">Gradient boosting</text>
+<path d="M230,235 H645.9 Q649.9,235 649.9,239 V253 Q649.9,257 645.9,257 H230 Z" fill="#b8bec6"/>
+<text x="659.9" y="251.0" font-size="15" text-anchor="start" font-weight="400" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#666666">70% of claims</text>
+<line x1="230" y1="92" x2="230" y2="268" stroke="#b8bec6"/></svg>

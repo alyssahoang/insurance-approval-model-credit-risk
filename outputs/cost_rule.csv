@@ -1,0 +1,6 @@
+rule,threshold,cost,claims_found
+Flag everyone,0.0,1121749.1496,1.0
+Threshold 0.50,0.5,453980.2443,0.6819
+Threshold 0.58 (Youden),0.58,400424.8083,0.6431
+Threshold 0.93 (cost-based),0.93,256149.4197,0.0731
+Flag nobody,1.01,236911.2643,0.0

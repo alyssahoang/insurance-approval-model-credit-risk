@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 282" width="960" height="282" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img"><title>Under the report’s cost rule, flagging nobody is the cheapest choice</title>
+<rect width="960" height="282" fill="#0d1117"/>
+<text x="24.0" y="38.0" font-size="22" text-anchor="start" font-weight="600" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#efefef">Under the report’s cost rule, flagging nobody is the cheapest choice</text>
+<text x="24.0" y="62.0" font-size="15" text-anchor="start" font-weight="400" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#9c9c9c">Total cost: 3 × revenue for a missed claim, 0.5 × revenue for a wrong flag (currency not stated)</text>
+<text x="246.0" y="119.0" font-size="15" text-anchor="end" font-weight="400" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#9c9c9c">Threshold 0.50</text>
+<path d="M260,103 H660.6 Q664.6,103 664.6,107 V121 Q664.6,125 660.6,125 H260 Z" fill="#565d66"/>
+<text x="674.6" y="119.0" font-size="15" text-anchor="start" font-weight="400" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#9c9c9c">454K, finds 68% of claims</text>
+<text x="246.0" y="163.0" font-size="15" text-anchor="end" font-weight="400" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#9c9c9c">Threshold 0.58 (Youden)</text>
+<path d="M260,147 H612.9 Q616.9,147 616.9,151 V165 Q616.9,169 612.9,169 H260 Z" fill="#565d66"/>
+<text x="626.9" y="163.0" font-size="15" text-anchor="start" font-weight="400" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#9c9c9c">400K, finds 64% of claims</text>
+<text x="246.0" y="207.0" font-size="15" text-anchor="end" font-weight="400" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#9c9c9c">Threshold 0.93 (cost-based)</text>
+<path d="M260,191 H484.3 Q488.3,191 488.3,195 V209 Q488.3,213 484.3,213 H260 Z" fill="#565d66"/>
+<text x="498.3" y="207.0" font-size="15" text-anchor="start" font-weight="400" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#9c9c9c">256K, finds 7% of claims</text>
+<text x="246.0" y="251.0" font-size="15" text-anchor="end" font-weight="600" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#efefef">Flag nobody</text>
+<path d="M260,235 H467.2 Q471.2,235 471.2,239 V253 Q471.2,257 467.2,257 H260 Z" fill="#e76624"/>
+<text x="481.2" y="251.0" font-size="15" text-anchor="start" font-weight="600" stroke="#0d1117" stroke-width="4" paint-order="stroke" fill="#efefef">237K, finds 0% of claims</text>
+<line x1="260" y1="92" x2="260" y2="268" stroke="#565d66"/></svg>

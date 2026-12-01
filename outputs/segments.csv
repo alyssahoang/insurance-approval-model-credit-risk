@@ -1,0 +1,30 @@
+value,policies,claims,field,claim_rate,share_of_policies,share_of_claims
+agt_0005,7444,494,agent_id,0.0664,0.1306,0.5923
+agt_0004,31663,173,agent_id,0.0055,0.5556,0.2074
+agt_0001,7713,77,agent_id,0.01,0.1353,0.0923
+agt_0002,5683,30,agent_id,0.0053,0.0997,0.036
+agt_0013,612,30,agent_id,0.049,0.0107,0.036
+agt_0003,356,8,agent_id,0.0225,0.0062,0.0096
+agt_0008,949,6,agent_id,0.0063,0.0167,0.0072
+agt_0006,672,4,agent_id,0.006,0.0118,0.0048
+TravelShield Core,3637,191,product_id,0.0525,0.0638,0.229
+SecurePlan Annual Lite,1282,143,product_id,0.1115,0.0225,0.1715
+SecurePlan Flex,11872,125,product_id,0.0105,0.2083,0.1499
+TravelShield Plus,2031,124,product_id,0.0611,0.0356,0.1487
+DriveSafe Rental Addon,7713,77,product_id,0.01,0.1353,0.0923
+TripGuard Cancel,16795,40,product_id,0.0024,0.2947,0.048
+TravelShield Basic,4914,22,product_id,0.0045,0.0862,0.0264
+TravelShield Value,2432,19,product_id,0.0078,0.0427,0.0228
+singapore,11942,506,location,0.0424,0.2095,0.6067
+china,4345,44,location,0.0101,0.0762,0.0528
+australia,3323,34,location,0.0102,0.0583,0.0408
+thailand,5303,32,location,0.006,0.093,0.0384
+united states,2299,32,location,0.0139,0.0403,0.0384
+malaysia,5355,20,location,0.0037,0.094,0.024
+hong kong,2174,15,location,0.0069,0.0381,0.018
+indonesia,3107,15,location,0.0048,0.0545,0.018
+f67ab10a,7971,316,person_gender,0.0396,0.1399,0.3789
+08f27188,8379,262,person_gender,0.0313,0.147,0.3141
+9b2d5b46,40643,256,person_gender,0.0063,0.7131,0.307
+type_b,15696,536,entity_type,0.0341,0.2754,0.6427
+type_a,41297,298,entity_type,0.0072,0.7246,0.3573
